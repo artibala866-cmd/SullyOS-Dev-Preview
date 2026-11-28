@@ -217,7 +217,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 7
 
-      # Recheck relationship prompt simplification, roleplay tone and mobile identity field on latest source.
+      # Re-run exact chat request assertions after relationship prompt simplification.
       - name: Install Chinese fonts for accurate text snapshots
         shell: bash
         run: |
